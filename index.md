@@ -190,6 +190,7 @@
 | bufo-came-into-the-office-just-to-use-the-printer.png | ![bufo-came-into-the-office-just-to-use-the-printer.png](bufos/bufo-came-into-the-office-just-to-use-the-printer.png) |
 | bufo-can't-believe-heartbreak-feels-good-in-a-place-like-this.png | ![bufo-can't-believe-heartbreak-feels-good-in-a-place-like-this.png](bufos/bufo-can't-believe-heartbreak-feels-good-in-a-place-like-this.png) |
 | bufo-can't-help-but-wonder-who-watches-the-watchmen.png | ![bufo-can't-help-but-wonder-who-watches-the-watchmen.png](bufos/bufo-can't-help-but-wonder-who-watches-the-watchmen.png) |
+| bufo-can-see-all-the-threads.png | ![bufo-can-see-all-the-threads.png](bufos/bufo-can-see-all-the-threads.png) |
 | bufo-canada.png | ![bufo-canada.png](bufos/bufo-canada.png) |
 | bufo-cant-believe-your-audacity.png | ![bufo-cant-believe-your-audacity.png](bufos/bufo-cant-believe-your-audacity.png) |
 | bufo-cant-find-a-pull-request.png | ![bufo-cant-find-a-pull-request.png](bufos/bufo-cant-find-a-pull-request.png) |
@@ -424,6 +425,7 @@
 | bufo-forgot-how-to-type.gif | ![bufo-forgot-how-to-type.gif](bufos/bufo-forgot-how-to-type.gif) |
 | bufo-forgot-that-you-existed-it-isnt-love-it-isnt-hate-its-just-indifference.png | ![bufo-forgot-that-you-existed-it-isnt-love-it-isnt-hate-its-just-indifference.png](bufos/bufo-forgot-that-you-existed-it-isnt-love-it-isnt-hate-its-just-indifference.png) |
 | bufo-forgot-to-charge-his-airpods-before-the-flight-and-now-has-to-be-alone-with-his-thoughts.png | ![bufo-forgot-to-charge-his-airpods-before-the-flight-and-now-has-to-be-alone-with-his-thoughts.png](bufos/bufo-forgot-to-charge-his-airpods-before-the-flight-and-now-has-to-be-alone-with-his-thoughts.png) |
+| bufo-forgot-to-think-before-speaking.gif | ![bufo-forgot-to-think-before-speaking.gif](bufos/bufo-forgot-to-think-before-speaking.gif) |
 | bufo-found-a-cockroach-in-the-office.png | ![bufo-found-a-cockroach-in-the-office.png](bufos/bufo-found-a-cockroach-in-the-office.png) |
 | bufo-found-some-more-leeks.png | ![bufo-found-some-more-leeks.png](bufos/bufo-found-some-more-leeks.png) |
 | bufo-found-the-leeks.png | ![bufo-found-the-leeks.png](bufos/bufo-found-the-leeks.png) |
@@ -1004,6 +1006,7 @@
 | bufo-offers-you-a-monster-early-in-the-morning.png | ![bufo-offers-you-a-monster-early-in-the-morning.png](bufos/bufo-offers-you-a-monster-early-in-the-morning.png) |
 | bufo-offers-you-a-pint-m8.png | ![bufo-offers-you-a-pint-m8.png](bufos/bufo-offers-you-a-pint-m8.png) |
 | bufo-offers-you-a-red-bull-early-in-the-morning.png | ![bufo-offers-you-a-red-bull-early-in-the-morning.png](bufos/bufo-offers-you-a-red-bull-early-in-the-morning.png) |
+| bufo-offers-you-a-stacked-pr.png | ![bufo-offers-you-a-stacked-pr.png](bufos/bufo-offers-you-a-stacked-pr.png) |
 | bufo-offers-you-a-suspiciously-not-urgent-ticket.png | ![bufo-offers-you-a-suspiciously-not-urgent-ticket.png](bufos/bufo-offers-you-a-suspiciously-not-urgent-ticket.png) |
 | bufo-offers-you-an-urgent-ticket.png | ![bufo-offers-you-an-urgent-ticket.png](bufos/bufo-offers-you-an-urgent-ticket.png) |
 | bufo-offers-you-dangerously-high-rate-limits.png | ![bufo-offers-you-dangerously-high-rate-limits.png](bufos/bufo-offers-you-dangerously-high-rate-limits.png) |
@@ -1265,6 +1268,7 @@
 | bufo-stargazing.png | ![bufo-stargazing.png](bufos/bufo-stargazing.png) |
 | bufo-stars-in-a-old-timey-talkie.png | ![bufo-stars-in-a-old-timey-talkie.png](bufos/bufo-stars-in-a-old-timey-talkie.png) |
 | bufo-starstruck.png | ![bufo-starstruck.png](bufos/bufo-starstruck.png) |
+| bufo-starting-to-think-his-team-is-abusing-stacked-prs.png | ![bufo-starting-to-think-his-team-is-abusing-stacked-prs.png](bufos/bufo-starting-to-think-his-team-is-abusing-stacked-prs.png) |
 | bufo-stay-puft-marshmallow.png | ![bufo-stay-puft-marshmallow.png](bufos/bufo-stay-puft-marshmallow.png) |
 | bufo-steals-your-thunder.png | ![bufo-steals-your-thunder.png](bufos/bufo-steals-your-thunder.png) |
 | bufo-stick-reverse.gif | ![bufo-stick-reverse.gif](bufos/bufo-stick-reverse.gif) |
@@ -1286,6 +1290,7 @@
 | bufo-stripe.png | ![bufo-stripe.png](bufos/bufo-stripe.png) |
 | bufo-stuffed.png | ![bufo-stuffed.png](bufos/bufo-stuffed.png) |
 | bufo-style.png | ![bufo-style.png](bufos/bufo-style.png) |
+| bufo-suit.png | ![bufo-suit.png](bufos/bufo-suit.png) |
 | bufo-sun-bless.png | ![bufo-sun-bless.png](bufos/bufo-sun-bless.png) |
 | bufo-sunny-side-up.png | ![bufo-sunny-side-up.png](bufos/bufo-sunny-side-up.png) |
 | bufo-surf.png | ![bufo-surf.png](bufos/bufo-surf.png) |
@@ -1662,6 +1667,7 @@
 | smol-bufo-feels-blessed.png | ![smol-bufo-feels-blessed.png](bufos/smol-bufo-feels-blessed.png) |
 | smol-bufo-has-a-smol-pull-request-that-needs-reviews-and-he-promises-it-will-only-take-a-minute.png | ![smol-bufo-has-a-smol-pull-request-that-needs-reviews-and-he-promises-it-will-only-take-a-minute.png](bufos/smol-bufo-has-a-smol-pull-request-that-needs-reviews-and-he-promises-it-will-only-take-a-minute.png) |
 | so-bufoful.gif | ![so-bufoful.gif](bufos/so-bufoful.gif) |
+| someone-trapped-bufo-in-a-donut.png | ![someone-trapped-bufo-in-a-donut.png](bufos/someone-trapped-bufo-in-a-donut.png) |
 | spider-bufo.png | ![spider-bufo.png](bufos/spider-bufo.png) |
 | spotify-wrapped-reminded-bufo-his-listening-patterns-are-a-little-unhinged.png | ![spotify-wrapped-reminded-bufo-his-listening-patterns-are-a-little-unhinged.png](bufos/spotify-wrapped-reminded-bufo-his-listening-patterns-are-a-little-unhinged.png) |
 | super-bufo-bros.png | ![super-bufo-bros.png](bufos/super-bufo-bros.png) |
@@ -1690,6 +1696,7 @@
 | whatever-youre-doing-its-attracting-the-bufos.png | ![whatever-youre-doing-its-attracting-the-bufos.png](bufos/whatever-youre-doing-its-attracting-the-bufos.png) |
 | when-bufo-falls-in-love.png | ![when-bufo-falls-in-love.png](bufos/when-bufo-falls-in-love.png) |
 | whenlifegetsatbufo.png | ![whenlifegetsatbufo.png](bufos/whenlifegetsatbufo.png) |
+| whos-that-bufo.png | ![whos-that-bufo.png](bufos/whos-that-bufo.png) |
 | with-friends-like-this-bufo-doesnt-need-enemies.png | ![with-friends-like-this-bufo-doesnt-need-enemies.png](bufos/with-friends-like-this-bufo-doesnt-need-enemies.png) |
 | wreck-it-bufo.png | ![wreck-it-bufo.png](bufos/wreck-it-bufo.png) |
 | wrong-frog.png | ![wrong-frog.png](bufos/wrong-frog.png) |
