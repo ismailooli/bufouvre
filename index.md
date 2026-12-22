@@ -733,6 +733,7 @@
 | bufo-lit.gif | ![bufo-lit.gif](bufos/bufo-lit.gif) |
 | bufo-littlefoot-is-upset.png | ![bufo-littlefoot-is-upset.png](bufos/bufo-littlefoot-is-upset.png) |
 | bufo-loading.gif | ![bufo-loading.gif](bufos/bufo-loading.gif) |
+| bufo-locks-in.gif | ![bufo-locks-in.gif](bufos/bufo-locks-in.gif) |
 | bufo-lol-cry.gif | ![bufo-lol-cry.gif](bufos/bufo-lol-cry.gif) |
 | bufo-lol.png | ![bufo-lol.png](bufos/bufo-lol.png) |
 | bufo-lolsob.png | ![bufo-lolsob.png](bufos/bufo-lolsob.png) |
